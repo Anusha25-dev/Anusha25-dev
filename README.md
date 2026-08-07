@@ -24,5 +24,5 @@ Focusing on Artificial Intelligence & Machine Learning, I am passionate about br
 
 ## 🔍 Current Focus & Research
 
-* **Industry Internship:** Designing and implementing **Agentic AI** frameworks to automate  retail outlet segmentation and market analysis workflows.
+* **Industry Internship:** Designed and implemented **Agentic AI** frameworks to automate  retail outlet segmentation and market analysis workflows.
 * **Research & Bibliometrics:** Investigating **Intrauterine Growth Restriction (IUGR)** early-stage detection paradigms using Machine Learning to improve predictive accuracy in maternal-fetal healthcare datasets.
